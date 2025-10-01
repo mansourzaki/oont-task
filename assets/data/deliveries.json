@@ -1,0 +1,57 @@
+[
+    {
+        "id": "DEL-1001",
+        "customer": "Alice Smith",
+        "address": "221B Baker Street, London",
+        "status": "Completed",
+        "events": [
+            {
+                "status": "In Progress",
+                "at": "2025-08-28T10:15:00Z",
+                "lat": 51.523,
+                "lng": -0.158
+            },
+            {
+                "status": "Completed",
+                "at": "2025-08-28T10:45:00Z",
+                "lat": 51.530,
+                "lng": -0.180
+            }
+        ]
+    },
+    {
+        "id": "DEL-1002",
+        "customer": "Bob Jones",
+        "address": "742 Evergreen Terrace",
+        "status": "Created",
+        "events": []
+    },
+    {
+        "id": "DEL-1003",
+        "customer": "Bob Jones",
+        "address": "Bachstrasse 123, 10115 Berlin",
+        "status": "Created",
+        "events": []
+    },
+    {
+        "id": "DEL-1004",
+        "customer": "Bob Jones",
+        "address": "Bachstrasse 123, 10115 Berlin",
+        "status": "In Progress",
+        "events": [
+            {
+                "status": "In Progress",
+                "at": "2025-08-28T10:15:00Z",
+                "lat": 51.523,
+                "lng": -0.158
+            }
+        ]
+    },
+    {
+        "id": "DEL-1005",
+        "customer": "Bob Jones",
+        "address": "Erwin Strasse 123, 10115 Berlin",
+        "status": "Created",
+        "events": []
+    }
+]
